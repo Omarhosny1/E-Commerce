@@ -1,0 +1,50 @@
+.all-items{
+    margin-top: 1em;
+    width: 100vw;
+    /* height: 15em; */
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    place-items: center;
+    gap: 2em;
+}
+.item-sel{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-direction: column;
+}
+.photo{
+    width: 12em;
+    height: 12em;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #84accf2f;
+}
+.photo img{
+    width: 70%;
+    transition: .5s all ease;
+}
+.item-sel p{
+    width: 95%;
+    height: 2.2em;
+    border-radius: 2em;
+    position: absolute;
+    top: 75%;
+    font-size: 1.5em;
+    color: white;
+    background-color: #0088ff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: .2s;
+}
+.item-sel p:hover{
+    background-color: #0a4e8a;
+}
+.photo img:hover{
+    transform: scale(1.2);
+}

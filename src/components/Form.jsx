@@ -1,0 +1,44 @@
+import React from 'react'
+
+const Form = () => {
+    return (
+        <div className=' h-auto w-75 rounded-3 shadow mt-5 form'>
+            <form method='POST' className=''>
+                <div className='box gap-3 mb-3'>
+                <div className='d-flex label flex-column '>
+                    <label htmlFor="name">your name (required)</label>
+                    <input className='rounded-3 form-control' type="text" name="name" id="name" required />
+                </div>
+                <div className='d-flex label flex-column '>
+                    <label htmlFor="email">your email (required)</label>
+                    <input className='rounded-3 form-control' type="email" name="email" id="email" required />
+                </div>
+                </div>
+                <div className='box gap-3 mb-3'>
+                <div className='d-flex label flex-column '>
+                    <label htmlFor="subject">subject</label>
+                    <input className='rounded-3 form-control' type="text" name="subject" id="subject" />
+                </div>
+                <div className='d-flex label flex-column '>
+                    <label htmlFor="subject">department</label>
+                    <select className='select' name="department" id="department">
+                        <option value="department">business department</option>
+                        <option value="department">personal department</option>
+                        <option value="department">support department</option>
+                        <option value="department">others</option>
+                    </select>
+                </div>
+                </div>
+                <div className='d-flex flex-column '>
+                    <label htmlFor="message">
+                        message
+                    </label>
+                    <textarea className='form-control' type="text" name="message" id="message" style={{maxHeight:"130px"}} />
+                </div>
+                <button className='btn btn-primary ' onClick={(e)=>(e.preventDefault())} type="submit">send</button>
+            </form>
+        </div>
+    )
+}
+
+export default Form
