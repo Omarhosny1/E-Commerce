@@ -9,7 +9,7 @@ const Headco = () => {
           <i class='bx bx-envelope rounded-circle bg-primary text-white' ></i>
           <h4>email</h4>
           <p className='text-lowercase'>mohammedsayeed4554@gmail.com</p>
-          <p className='text-lowercase'>omarhosny@gmail.com</p>
+          <p className='text-lowercase'>omhosny66@gmail.com</p>
         </div>
         <div className="two-co co w-100 rounded-5 shadow d-flex align-items-center justify-content-evenly flex-column">
           <i class='bx bxs-phone rounded-circle bg-primary text-white' ></i>

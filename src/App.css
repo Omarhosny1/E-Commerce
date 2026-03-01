@@ -290,7 +290,7 @@ a{
 
 }
 .txt{
-  background-image: url(/src/assets/iPhone-17.png);
+  background-image: url(assets/iPhone-17.png);
   background-position: center top;
   background-size: 100% 100%;
   padding-left: 2em;
@@ -324,7 +324,7 @@ a{
 }
 .tab,.wat{
   border-radius: 2em;
-  background-image: url(/src/assets/Picsart_25-09-11_23-47-15-600.png);
+  background-image: url(assets/Picsart_25-09-11_23-47-15-600.png);
   background-position: center;
   background-size: 100% 100%;
   width: 100%;
@@ -339,7 +339,7 @@ a{
   font-size: 1.2em;
 }
 .wat{
-  background-image: url(./assets/Picsart_25-09-11_23-45-48-285.png);
+  background-image: url(assets/Picsart_25-09-11_23-45-48-285.png);
   background-position: center;
   background-size: cover;
 }

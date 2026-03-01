@@ -1,13 +1,13 @@
 import React from 'react'
 import News from './News'
-
+import img1 from '../assets/Free-removebg-preview.png'
 const Footer = () => {
   return (
     <div className='footer w-100'>
         <News/>
         <div className='w-100 d-grid alfooter'>
             <div className='d-flex align-items-center w-100 justify-content-evenly flex-column'>
-                <img src="src\assets\Free-removebg-preview.png" style={{width:"220px"}} alt="" />
+                <img src={img1} style={{width:"220px"}} alt="" />
                 <h4>our address</h4>
                 <p>cairo</p>
                 <p>alex</p>

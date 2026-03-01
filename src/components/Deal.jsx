@@ -1,5 +1,5 @@
 import React from 'react'
-
+import img from "../assets/0-116888-15-MBA-xl-removebg-preview.png"
 const Deal = () => {
   return (
     <div className='container h-auto' data-aos="fade-up">
@@ -12,7 +12,7 @@ const Deal = () => {
         </div>
         <div className='right mt-4'>
             <div className="bg-right"></div>
-            <img src="src\assets\0-116888-15-MBA-xl-removebg-preview.png" alt=""  />
+            <img src={img} alt=""  />
         </div>
       </div>
     </div>

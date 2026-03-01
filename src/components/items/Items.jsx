@@ -1,6 +1,10 @@
 import React from 'react'
 import './items.css'
 import tab from '../../assets/download.png'
+import Android from '../../assets/Samsung-Galaxy-S25-Ultra-5G-removebg-preview.png'
+import iphone16 from '../../assets/iPhone-16-pro-silver-1.png'
+import laptop from '../../assets/labtop-hp-15.webp'
+import watch from '../../assets/smart-watch.png'
 const Items = () => {
   return (
     <div className='mt-5 items'>
@@ -8,25 +12,25 @@ const Items = () => {
         <div className="all-items  w-100">
             <div className="item-sel">
                 <div className="photo rounded-circle">
-                    <img src="https://sell.grademobile.co.uk/media/2466/catalog/iPhone-16-pro-silver-1.png" alt="" />
+                    <img src={iphone16} alt="" />
                 </div>
                     <p>Apple</p>
             </div>
             <div className="item-sel">
                 <div className="photo rounded-circle">
-                    <img src="src\assets\Samsung-Galaxy-S25-Ultra-5G-removebg-preview.png" alt="" />
+                    <img src={Android} alt="" />
                 </div>
                     <p>Android</p>
             </div>
             <div className="item-sel">
                 <div className="photo rounded-circle d-flex flex-column align-items-center justify-content-evenly">
-                    <img src="https://www.startech.com.bd/image/cache/catalog/laptop/hp-laptop/15-fd0209tu/15-fd0208tu-01-228x228.webp" alt="" />
+                    <img src={laptop} alt="" />
                 </div>
                     <p>laptops</p>
             </div>
             <div className="item-sel">
                 <div className="photo rounded-circle">
-                    <img src="https://static.vecteezy.com/system/resources/thumbnails/046/829/689/small_2x/smart-watch-isolated-on-transparent-background-png.png" alt="" />
+                    <img src={watch} alt="" />
                 </div>
                     <p>smart watches</p>
             </div>

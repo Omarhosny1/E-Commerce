@@ -2,8 +2,6 @@
 // import 'bootstrap/dist/js/bootstrap.bundle.min.js';
 
 import { Link } from "react-router-dom";
-
-// import './Shop'
 export default function Buttons(){
     function filterItems(category) {
         let items = document.querySelectorAll('.product');

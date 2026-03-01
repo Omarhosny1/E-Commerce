@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom"
-
+import img from "../assets/Free-removebg-preview.png"
 function Nav({cartCounter}) {
     function toggleTheme() {
         const Theme = document.querySelector('.theme');
@@ -13,7 +13,7 @@ function Nav({cartCounter}) {
     return (
         <div>
             <header class=" d-flex align-items-center justify-content-evenly shadow-sm ">
-                <img src="src\assets\Free-removebg-preview.png" alt="logo" width={"180px"} />
+                <img src={img} alt="logo" width={"180px"} />
                 <nav class="d-flex align-items-center">
                     <div id="menu" class="links-container d-flex align-items-center justify-content-around">
                         <Link to="/">Home</Link>
